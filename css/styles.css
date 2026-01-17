@@ -1,0 +1,41 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Tipografía general */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* Personalización de Bootstrap */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+main h1,
+main h2 {
+    color: #b22222;
+}
+
+/* Imagen */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Footer */
+footer {
+    margin-top: 50px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    main h1 {
+        font-size: 1.8rem;
+    }
+}
